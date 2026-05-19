@@ -27,31 +27,23 @@ const Navbar = () => {
     <header 
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ease-in-out ${
         scrolled 
-          ? 'py-3 bg-white/90 backdrop-blur-md shadow-lg' 
-          : 'py-5 bg-white shadow-sm'
+          ? 'pt-2 pb-1 bg-white/90 backdrop-blur-md shadow-lg' 
+          : 'pt-3 pb-1 bg-white shadow-sm'
       }`}
     >
       <div className="container mx-auto px-6 md:px-12 flex justify-between items-center">
         
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-3 group">
+        <Link to="/" className="flex items-center group">
           <img 
             src="/logo.png" 
             alt="Stellar Stride" 
-            className={`transition-all duration-500 ${scrolled ? 'h-10' : 'h-12'} group-hover:scale-105`} 
+            className={`transition-all duration-500 object-contain w-auto ${scrolled ? 'h-12 lg:h-16' : 'h-16 lg:h-24'} group-hover:scale-105`} 
           />
-          <span className="flex flex-col">
-            <span className="font-display font-bold text-xl md:text-2xl text-primary leading-none tracking-tight">
-              Stellar Stride
-            </span>
-            <span className="text-[0.65rem] md:text-xs text-accent font-semibold tracking-[0.2em] mt-1">
-              TECHSOLUTION
-            </span>
-          </span>
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
           {navLinks.map((link) => (
             <NavLink
               key={link.name}
@@ -78,7 +70,7 @@ const Navbar = () => {
 
         {/* Mobile Menu Button */}
         <button 
-          className="md:hidden text-primary hover:text-accent transition-colors focus:outline-none" 
+          className="lg:hidden text-primary hover:text-accent transition-colors focus:outline-none" 
           onClick={toggleMenu}
         >
           {isOpen ? <X size={28} /> : <Menu size={28} />}
@@ -87,7 +79,7 @@ const Navbar = () => {
 
       {/* Mobile Navigation Menu */}
       <div 
-        className={`md:hidden absolute top-full left-0 w-full bg-white shadow-xl overflow-hidden transition-all duration-500 ease-in-out ${
+        className={`lg:hidden absolute top-full left-0 w-full bg-white shadow-xl overflow-hidden transition-all duration-500 ease-in-out ${
           isOpen ? 'max-h-96 border-t border-gray-100 opacity-100' : 'max-h-0 opacity-0'
         }`}
       >

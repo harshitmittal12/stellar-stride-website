@@ -15,20 +15,12 @@ const Footer = () => {
           
           {/* Column 1: Brand */}
           <div className="col-span-1 md:col-span-2 lg:col-span-1 flex flex-col items-start">
-            <Link to="/" className="flex items-center gap-3 group mb-6">
+            <Link to="/" className="flex items-center group mb-6">
               <img 
                 src="/logo.png" 
                 alt="Stellar Stride" 
-                className="h-10 transition-transform duration-500 group-hover:scale-105 brightness-0 invert" 
+                className="h-16 lg:h-20 w-auto object-contain transition-transform duration-500 group-hover:scale-105 brightness-0 invert" 
               />
-              <span className="flex flex-col">
-                <span className="font-display font-bold text-xl text-white leading-none tracking-tight">
-                  Stellar Stride
-                </span>
-                <span className="text-[0.65rem] text-accent font-semibold tracking-[0.2em] mt-1">
-                  TECHSOLUTION
-                </span>
-              </span>
             </Link>
             <p className="text-sm text-gray-400 mb-8 leading-relaxed">
               Empowering businesses with enterprise-grade scalable technology, cutting-edge software solutions, and comprehensive IT services.
